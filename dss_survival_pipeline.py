@@ -37,28 +37,18 @@ TIME_COL = "EFDSSTime"
 
 CATEGORICAL_PREDICTORS = [
     "PtGender",
-    "Sexcd",
     "RaceABC",
     "AlcGenCode",
     "TobGenCode",
-    "TobCode",
-    "WUHNCI",
     "Wuhnci_Code",
-    "cT",
-    "cN",
     "SiteCode",
-    "NeckDissection",
     "DOI05mmorless1gt5102gt10",
     "PVICode",
     "PNICode",
     "BonInv",
     "MarginCodeDKZ",
     "GradeCode",
-    "X8theditionpTwithClinicalMaxDim",
-    "X8thedpNGenCode",
-    "X8theditionStagecdwithClinicalMaxDim",
     "ENE_cd",
-    "Age60",
 ]
 
 CONTINUOUS_PREDICTORS = [
@@ -85,6 +75,7 @@ CONTINUOUS_PREDICTORS = [
     "MCH_pg",
     "MCHC_g_per_dL",
     "RDW_percent",
+    "Totalpositive",
 ]
 
 ALL_PREDICTORS = CATEGORICAL_PREDICTORS + CONTINUOUS_PREDICTORS
