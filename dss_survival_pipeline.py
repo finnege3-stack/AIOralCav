@@ -75,6 +75,7 @@ CONTINUOUS_PREDICTORS = [
     "MCH_pg",
     "MCHC_g_per_dL",
     "RDW_percent",
+    "Totalpositive",
 ]
 
 ALL_PREDICTORS = CATEGORICAL_PREDICTORS + CONTINUOUS_PREDICTORS
